@@ -3,18 +3,143 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Konstantin Kim - Recurve archer</title>
+<title>Konstantin Kim — Recurve Archer | HKC Archery Club, Charlotte NC</title>
+<meta name="description" content="Konstantin Kim is a recurve archer from Charlotte, NC, training at HKC Archery Club with coaches Igor Li and Jae Choi. On the road to the Olympics — one arrow at a time.">
+<meta property="og:title" content="Konstantin Kim — Recurve Archer">
+<meta property="og:description" content="Recurve archer, HKC Archery Club, Charlotte, NC. On the road to the Olympics.">
+<meta property="og:image" content="photo-draw-close.jpg">
 <style>
-body { font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 60px 20px; background: #0f1e2e; color: white; }
-h1 { font size: 42px; margin-bottom: 10px; }
-p { front-size: 18px; color: #cfe3ff; }
-a { display: inline-block; margin-top: 30px; padding: 14px 28px; background: #ffc700; color: #111; text-decoration: none; front-weight: bold; border-radius: 8px; }
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #0f1e2e; color: #fff; line-height: 1.6; }
+a { color: #ffc700; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+header { position: sticky; top: 0; background: rgba(15,30,46,.95); border-bottom: 1px solid #24394f; z-index: 10; }
+nav { max-width: 1000px; margin: 0 auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+nav b { font-size: 18px; letter-spacing: 1px; }
+nav b span { color: #ffc700; }
+nav a { color: #cfe3ff; text-decoration: none; margin-left: 18px; font-size: 15px; }
+nav a:hover { color: #ffc700; }
+.hero { display: flex; gap: 32px; align-items: center; padding: 64px 0 48px; flex-wrap: wrap; }
+.hero-text { flex: 1; min-width: 280px; }
+.hero-text h1 { font-size: 48px; line-height: 1.1; margin: 0 0 12px; }
+.hero-text h1 span { color: #ffc700; }
+.hero-text p { font-size: 19px; color: #cfe3ff; margin: 0 0 24px; }
+.hero img { flex: 1; min-width: 280px; width: 100%; border-radius: 16px; border: 1px solid #24394f; }
+.btn { display: inline-block; padding: 14px 28px; background: #ffc700; color: #111; text-decoration: none; font-weight: bold; border-radius: 10px; margin-right: 12px; margin-bottom: 10px; }
+.btn.ghost { background: transparent; color: #fff; border: 1px solid #ffc700; }
+section { padding: 48px 0; }
+h2 { font-size: 30px; margin: 0 0 16px; }
+h2 span { color: #ffc700; }
+section p { color: #cfe3ff; font-size: 18px; }
+.about { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
+.about-text { flex: 1; min-width: 280px; }
+.about img { width: 300px; max-width: 100%; border-radius: 16px; border: 1px solid #24394f; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+.card { background: #16283d; border: 1px solid #24394f; border-radius: 14px; padding: 20px; }
+.card b { display: block; font-size: 18px; margin-bottom: 6px; }
+.card p { font-size: 16px; margin: 0; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+.gallery figure { margin: 0; background: #16283d; border: 1px solid #24394f; border-radius: 14px; overflow: hidden; }
+.gallery img { width: 100%; height: 320px; object-fit: cover; object-position: center top; display: block; }
+.gallery figcaption { padding: 12px 14px; font-size: 15px; color: #cfe3ff; }
+.reel { max-width: 420px; margin: 24px auto 0; }
+.reel video { width: 100%; border-radius: 16px; border: 1px solid #24394f; background: #000; display: block; }
+.training { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+.training figure { margin: 0; background: #16283d; border: 1px solid #24394f; border-radius: 14px; overflow: hidden; }
+.training video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; background: #000; }
+.training figcaption { padding: 12px 14px; font-size: 15px; color: #cfe3ff; }
+.cta { background: #16283d; border: 1px solid #24394f; border-radius: 16px; padding: 32px; text-align: center; }
+.cta p { margin-top: 0; }
+footer { text-align: center; color: #8fa8c4; font-size: 14px; padding: 32px 20px; border-top: 1px solid #24394f; }
+@media (max-width: 600px) { .hero-text h1 { font-size: 36px; } nav a { margin-left: 10px; font-size: 14px; } .gallery img { height: 260px; } }
 </style>
 </head>
 <body>
-<h1> Konstantin Kim</h1>
-<p>Recurve archer - HKC Archery Club, Charlotte, NC<p>
-<p>On the road to the Olympics. One arrow at a time.</p>
-<a href="https://instagram.com/archer_nc">Follow @archer_nc</a>
+
+<header>
+<nav>
+<b>KONSTANTIN <span>KIM</span></b>
+<div>
+<a href="#about">About</a>
+<a href="#gallery">Photos</a>
+<a href="#video">Video</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<div class="wrap">
+
+<div class="hero">
+<div class="hero-text">
+<h1>Konstantin Kim<br><span>Recurve Archer</span></h1>
+<p>HKC Archery Club, Charlotte, NC.<br>On the road to the Olympics. One arrow at a time.</p>
+<a class="btn" href="https://instagram.com/archer_nc">Follow @archer_nc</a>
+<a class="btn ghost" href="#video">Watch the Reel</a>
+</div>
+<img src="photo-draw-close.jpg" alt="Konstantin Kim at full draw with his white recurve bow">
+</div>
+
+<section id="about">
+<h2>About <span>me</span></h2>
+<div class="about">
+<div class="about-text">
+<p>I am a professional recurve archer. I train at HKC Archery Club in Charlotte, North Carolina, with coaches Igor Li and Jae Choi, and I compete with the Golden Draw team.</p>
+<p>Archery for me is not a hobby — it is discipline, focus and the road to the Olympics. Here I share my training, tournaments and what I learn on the way.</p>
+<div class="cards">
+<div class="card"><b>Recurve</b><p>Olympic recurve bow — my discipline and my main focus.</p></div>
+<div class="card"><b>Charlotte, NC</b><p>Home base: HKC Archery Club.</p></div>
+<div class="card"><b>Golden Draw</b><p>My team — we shoot, travel and compete together.</p></div>
+</div>
+</div>
+<img src="photo-coach.jpg" alt="Konstantin Kim with his coach at the range">
+</div>
+</section>
+
+<section id="gallery">
+<h2>Tournament <span>photos</span></h2>
+<p>From the range and the shooting line — training, tournaments and the Golden Draw team.</p>
+<div class="gallery">
+<figure><img src="photo-coach.jpg" alt="Konstantin Kim with his coach at the range"><figcaption>With my coach — before the start</figcaption></figure>
+<figure><img src="photo-draw-navy.jpg" alt="Konstantin Kim at full draw in a navy shirt"><figcaption>At full draw — USA Archery tournament</figcaption></figure>
+<figure><img src="photo-medals.jpg" alt="Golden Draw team with medals after the tournament"><figcaption>Golden Draw team — after the tournament, with medals</figcaption></figure>
+<figure><img src="photo-scope.jpg" alt="Konstantin Kim standing with his spotting scope"><figcaption>Checking the shot — focus between ends</figcaption></figure>
+<figure><img src="photo-line.jpg" alt="Archers on the shooting line, Konstantin on the left"><figcaption>On the shooting line</figcaption></figure>
+<figure><img src="photo-draw-close.jpg" alt="Close-up of Konstantin Kim at full draw"><figcaption>Full draw, close up</figcaption></figure>
+<figure><img src="photo-target.jpg" alt="Konstantin Kim with another archer at targets 81 and 82"><figcaption>Arrows in the gold — target 81</figcaption></figure>
+</div>
+</section>
+
+<section id="video">
+<h2>Watch: <span>Golden Draw</span></h2>
+<p>Trash Pandas vs Golden Draw — one team, one target.</p>
+<div class="reel">
+<video controls preload="metadata" poster="poster-reel.jpg" src="golden-draw-reel.mp4"></video>
+</div>
+
+<h2 style="margin-top:48px;">Training <span>at home</span></h2>
+<p>Reps on the backyard deck — the work behind the tournaments.</p>
+<div class="training">
+<figure><video controls preload="metadata" poster="poster-training1.jpg" src="training1.mp4"></video><figcaption>Training — full draw on the deck</figcaption></figure>
+<figure><video controls preload="metadata" poster="poster-training2.jpg" src="training2.mp4"></video><figcaption>Training — several shots in a row</figcaption></figure>
+<figure><video controls preload="metadata" poster="poster-training3.jpg" src="training3.mp4"></video><figcaption>Training — after the shot</figcaption></figure>
+</div>
+</section>
+
+<section id="contact">
+<div class="cta">
+<h2>Follow the journey</h2>
+<p>Training, tournaments and archery tips — on Instagram.</p>
+<a class="btn" href="https://instagram.com/archer_nc">Follow @archer_nc</a>
+<p style="margin-top:20px; font-size:16px;">For brands and clubs: send a DM on Instagram.</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+&copy; 2026 Konstantin Kim — Recurve Archer, Charlotte, NC
+</footer>
+
 </body>
 </html>
